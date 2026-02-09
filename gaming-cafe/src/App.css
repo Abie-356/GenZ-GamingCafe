@@ -1,0 +1,247 @@
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 4rem;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+  
+  /* The Gradient Text Magic */
+  background: linear-gradient(to right, #00f260, #0575e6);
+  -webkit-background-clip: text; /* For Chrome/Safari */
+  background-clip: text;         /* <--- ADD THIS STANDARD LINE */
+  color: transparent;
+  
+  text-shadow: 0 0 20px rgba(5, 117, 230, 0.5);
+}
+
+.subtitle {
+  color: #888;
+  font-size: 1.2rem;
+  margin-bottom: 60px;
+  letter-spacing: 2px;
+}
+
+/* THE GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* THE CARD */
+.card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 30px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Open State (Green) */
+.card.open {
+  border-bottom: 4px solid #00ff41;
+  box-shadow: 0 0 0 rgba(0, 255, 65, 0);
+}
+.card.open:hover {
+  box-shadow: 0 10px 30px rgba(0, 255, 65, 0.2);
+}
+
+/* Occupied State (Red) */
+.card.occupied {
+  border-bottom: 4px solid #ff003c;
+  opacity: 0.7;
+}
+
+/* ICONS & TEXT */
+.icon {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.3));
+}
+
+h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.specs {
+  color: #aaa;
+  font-size: 0.9rem;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 5px 10px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+/* STATUS BADGES */
+.status-badge {
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+.card.open .status-badge {
+  color: #00ff41;
+  background: rgba(0, 255, 65, 0.1);
+  border: 1px solid rgba(0, 255, 65, 0.2);
+}
+
+.card.occupied .status-badge {
+  color: #ff003c;
+  background: rgba(255, 0, 60, 0.1);
+  border: 1px solid rgba(255, 0, 60, 0.2);
+}
+
+/* BUTTONS */
+.btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 0.2s;
+}
+
+.btn.book {
+  background: #00ff41;
+  color: black;
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.4);
+}
+.btn.book:hover {
+  background: #00ff41;
+  box-shadow: 0 0 40px rgba(0, 255, 65, 0.6);
+  transform: scale(1.02);
+}
+
+.btn.reset {
+  background: transparent;
+  border: 1px solid #ff003c;
+  color: #ff003c;
+}
+.btn.reset:hover {
+  background: #ff003c;
+  color: white;
+  box-shadow: 0 0 20px rgba(255, 0, 60, 0.4);
+}
+/* --- NEW STYLES FOR HOME SCREEN --- */
+
+.menu-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.menu-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 60px 40px;
+  width: 300px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+}
+
+.menu-card.pc:hover {
+  border-color: #00f260;
+  box-shadow: 0 0 30px rgba(0, 242, 96, 0.3);
+}
+
+.menu-card.ps5:hover {
+  border-color: #0575e6;
+  box-shadow: 0 0 30px rgba(5, 117, 230, 0.3);
+}
+
+.back-btn {
+  background: transparent;
+  color: #888;
+  border: 1px solid #444;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 30px;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  color: white;
+  border-color: white;
+}
+
+/* HISTORY LOG STYLES */
+
+.menu-card.history:hover {
+  border-color: #f1c40f;
+  box-shadow: 0 0 30px rgba(241, 196, 15, 0.3);
+}
+
+.log-terminal {
+  background: #000;
+  border: 1px solid #333;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: left;
+  font-family: 'Courier New', monospace;
+  max-width: 600px;
+  margin: 0 auto;
+  min-height: 400px;
+}
+
+.log-entry {
+  border-bottom: 1px solid #222;
+  padding: 10px 0;
+  display: flex;
+  gap: 15px;
+}
+
+.log-time {
+  color: #666;
+}
+
+.log-action.green {
+  color: #00ff41;
+  font-weight: bold;
+}
+
+.log-action.red {
+  color: #ff003c;
+  font-weight: bold;
+}
+
+.log-device {
+  color: #fff;
+}
